@@ -1,4 +1,4 @@
-# Power BI | Dashboard Vendas de Jogos Eletrônicos
+# ![Power BI](https://shields.io) Power BI | Dashboard Vendas de Jogos Eletrônicos
 
 ## Dashboard no Power BI com indicadores de faturamento, filtros e gráficos interativos apresentando dados de vendas de jogos eletrônicos.
 
