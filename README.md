@@ -1,8 +1,8 @@
 # Power BI | Dashboard Vendas de Jogos Eletrônicos
 
-Dashboard no Power BI com indicadores de faturamento, filtros e gráficos interativos apresentando dados de vendas de jogos eletrônicos.
+## Dashboard no Power BI com indicadores de faturamento, filtros e gráficos interativos apresentando dados de vendas de jogos eletrônicos.
 
-![Dashboard](images/games_print.png)
+![Dashboard e Filtros](images/games-filtros.gif)
 
 
 ### Objetivo do Projeto: 
@@ -20,23 +20,22 @@ Com base nessas informações foi possível elaborar o dashboard com opções de
 ![Filtro de tempo](images/games-time-frame.gif)
 
 
+Informações rápidas das "dicas de ferramentas", recurso que permite visualizar facilmente detalhes específicos de um componente de algum gráfico ao passar a seta do mouse:  
 
-Informações rápidas das "dicas de ferramentas", recurso que permite visualizar facilmente detalhes específicos de um componente de algum gráfico:  
 
 ![KPIs](images/tool-tips.gif)
 
 ### Principais Desafios: 
 Tratei a base no Power Query e gerei uma nova tabela por meio da transposição apenas das colunas das regiões (União Europeia, Japão, EUA e Outros). Somente dessa forma foi possível viabilizar a opção desse tipo de filtro, uma vez que as regiões são nomes de colunas na tabela original. 
 
-
+![Tabela Original](images/tela_tabela_principal_games.png)
 
 Nova coluna criada contendo as 4 regiões cruzando com os demais dados:
 
+![Nova Tabela](images/tela_tabela_regioes_games.png)
 
 
-![Filtros](images/games-filtros.gif)
 
-Tecnologias Utilizadas: Power BI, Power Query
-Dataset: Video Game Sales (Kaggle)
+Tecnologias Utilizadas: Power BI, Power Query  
+Dataset: Video Game Sales (Kaggle)  
 Link: https://www.kaggle.com/datasets/gregorut/videogamesales/data
-Como acessar: "Baixe o arquivo .pbix nesta pasta para visualizar localmente no seu Power BI Desktop".
