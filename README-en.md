@@ -34,6 +34,6 @@ New column created containing the 4 regions, cross-referenced with the other dat
 
 ![New Table](images/tela_tabela_regioes_games.png)
 
-Technologies Used: Power BI, Power Query
-Dataset: Video Game Sales (Kaggle)
+Technologies Used: Power BI, Power Query  
+Dataset: Video Game Sales (Kaggle)  
 Link: https://www.kaggle.com/datasets/gregorut/videogamesales/data
